@@ -26,7 +26,7 @@ export default function Navbar() {
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center">
             <Link href="/" className="flex items-center">
-              <h1 className="text-xl font-bold text-indigo-600 hover:text-indigo-700 transition-colors">MyCompany</h1>
+              <h1 className="text-xl font-bold text-indigo-600 hover:text-indigo-700 transition-colors">Test Project</h1>
             </Link>
           </div>
 
@@ -34,7 +34,7 @@ export default function Navbar() {
           <div className="hidden md:flex items-center space-x-6">
             <NavLink href="/">Home</NavLink>
             <NavLink href="/about">About</NavLink>
-            <NavLink href="/salary">Salary</NavLink>
+            
             <NavLink href="/contact">Contact</NavLink>
             <NavLink href="/admin">Admin</NavLink>
             
@@ -71,7 +71,7 @@ export default function Navbar() {
         <div className="px-2 pt-2 pb-4 space-y-1">
           <MobileNavLink href="/" onClick={() => setIsOpen(false)}>Home</MobileNavLink>
           <MobileNavLink href="/about" onClick={() => setIsOpen(false)}>About</MobileNavLink>
-          <MobileNavLink href="/salary" onClick={() => setIsOpen(false)}>Salary</MobileNavLink>
+         
           <MobileNavLink href="/contact" onClick={() => setIsOpen(false)}>Contact</MobileNavLink>
           <MobileNavLink href="/admin" onClick={() => setIsOpen(false)}>Admin</MobileNavLink>
         </div>

@@ -86,7 +86,7 @@ export default function Home() {
       };
 
       const response = await authAxios.post('/api/salary', submissionData);
-      console.log('Submission successful:', response.data);
+      //console.log('Submission successful:', response.data);
       
       setSubmitSuccess(true);
       setIsModalOpen(false);
@@ -105,7 +105,7 @@ export default function Home() {
         location: ''
       });
     } catch (error) {
-      console.error('Submission failed:', error);
+      //console.error('Submission failed:', error);
       alert('Failed to submit salary data. Please try again.');
     } finally {
       setIsSubmitting(false);
